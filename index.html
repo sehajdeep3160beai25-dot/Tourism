@@ -1,0 +1,232 @@
+<!-- =========================
+INDEX.HTML
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tourism Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================
+NAVBAR
+========================= -->
+<header class="navbar">
+
+<h1 class="logo">Tourism</h1>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#packages">Packages</a>
+<a href="#hotels">Hotels</a>
+<a href="#restaurants">Restaurants</a>
+<a href="#book">Book</a>
+
+<a href="#myBookingsSection" id="myBookingsNav" style="display:none;">
+My Bookings
+</a>
+
+<!-- NEW -->
+<span id="userDisplay"></span>
+<button id="themeBtn">🌙</button>
+
+</nav>
+
+</header>
+
+<!-- =========================
+AUTH BUTTONS
+========================= -->
+<div class="auth-buttons">
+
+<button id="loginOpen">Login</button>
+
+<button id="signupOpen">Sign Up</button>
+
+</div>
+
+<!-- =========================
+HERO SECTION
+========================= -->
+<section class="hero" id="home">
+
+<div class="overlay">
+
+<h2>Travel In Luxury</h2>
+
+<p>Explore premium destinations worldwide</p>
+
+<button id="exploreBtn">Explore Now</button>
+
+</div>
+
+</section>
+
+<!-- =========================
+PACKAGES
+========================= -->
+<section class="section" id="packages">
+
+<h2>Tour Packages</h2>
+
+<div id="packageContainer" class="grid"></div>
+
+</section>
+
+<!-- =========================
+HOTELS
+========================= -->
+<section class="section" id="hotels">
+
+<h2>Best Hotels in Paris</h2>
+<div id="parisHotels" class="grid"></div>
+
+<h2 style="margin-top:80px;">Best Hotels in Dubai</h2>
+<div id="dubaiHotels" class="grid"></div>
+
+<h2 style="margin-top:80px;">Best Hotels in Maldives</h2>
+<div id="maldivesHotels" class="grid"></div>
+
+</section>
+
+<!-- =========================
+RESTAURANTS
+========================= -->
+<section class="section" id="restaurants">
+
+<h2>Best Restaurants in Paris</h2>
+<div id="parisRestaurants" class="grid"></div>
+
+<h2 style="margin-top:80px;">Best Restaurants in Dubai</h2>
+<div id="dubaiRestaurants" class="grid"></div>
+
+<h2 style="margin-top:80px;">Best Restaurants in Maldives</h2>
+<div id="maldivesRestaurants" class="grid"></div>
+
+</section>
+
+<!-- =========================
+BOOKING
+========================= -->
+<section class="section" id="book">
+
+<h2>Book Now</h2>
+
+<form id="bookingForm">
+
+<input type="text" id="name" placeholder="Your Name">
+
+<input type="email" id="email" placeholder="Your Email">
+
+<select id="place">
+
+<option value="">Choose Package</option>
+
+<option>Paris Escape</option>
+
+<option>Dubai Luxury</option>
+
+<option>Maldives Honeymoon</option>
+
+</select>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<p id="message"></p>
+
+</section>
+<!-- =========================
+MY BOOKINGS
+========================= -->
+<section class="section" id="myBookingsSection">
+
+<h2>My Bookings</h2>
+
+<div id="bookingList" class="grid"></div>
+
+</section>
+
+<!-- =========================
+LOGIN MODAL
+========================= -->
+<div class="modal" id="loginModal">
+
+<div class="modal-box">
+
+<span class="close" id="closeLogin">&times;</span>
+
+<h2>Welcome Back</h2>
+
+<form id="loginForm">
+
+<input type="email" id="loginEmail" placeholder="Enter Email">
+
+<input type="password" id="loginPassword" placeholder="Enter Password">
+
+<button type="submit">Login</button>
+
+</form>
+
+<p class="switch-text">
+Don't have an account?
+<span id="goSignup">Sign Up</span>
+</p>
+
+<p id="loginMessage"></p>
+
+</div>
+
+</div>
+
+<!-- =========================
+SIGNUP MODAL
+========================= -->
+<div class="modal" id="signupModal">
+
+<div class="modal-box">
+
+<span class="close" id="closeSignup">&times;</span>
+
+<h2>Create Account</h2>
+
+<form id="signupForm">
+
+<input type="text" id="signupName" placeholder="Full Name">
+
+<input type="email" id="signupEmail" placeholder="Enter Email">
+
+<input type="password" id="signupPassword" placeholder="Create Password">
+
+<button type="submit">Sign Up</button>
+
+</form>
+
+<p class="switch-text">
+Already have an account?
+<span id="goLogin">Login</span>
+</p>
+
+<p id="signupMessage"></p>
+
+</div>
+
+</div>
+
+<!-- =========================
+FOOTER
+========================= -->
+<footer>
+© 2026 Tourism. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
